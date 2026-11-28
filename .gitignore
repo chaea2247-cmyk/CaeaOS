@@ -1,0 +1,27 @@
+# Build output
+/build/
+/out/
+/cmake-build-*/
+/dist/
+/*.iso
+*.elf
+*.o
+*.obj
+*.pdb
+*.ilk
+*.map
+
+# Visual Studio / CMake user state
+.vs/
+CMakeUserPresets.json
+*.user
+*.suo
+
+# Tool downloads and generated vendor build output
+/tools/downloads/
+/tools/build/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
