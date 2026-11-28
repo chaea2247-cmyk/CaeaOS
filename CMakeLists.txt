@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.24)
 # CaeaOS uses a freestanding cross-compiler for its kernel. Configure the
 # compiler before enabling C/CXX languages (see cmake/toolchain-x86_64.cmake).
 if(NOT CMAKE_TOOLCHAIN_FILE AND NOT CAEAOS_HOST_TOOLS_ONLY)
-    message(STATUS "No toolchain selected. Configure with -DCMAKE_TOOLCHAIN_FILE=cmake/toolchain-x86_64.cmake")
+    message(STATUS "No freestanding kernel toolchain is included yet; host-only repository checks remain available.")
 endif()
 
 project(CaeaOS LANGUAGES NONE)
